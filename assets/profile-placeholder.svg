@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Portrait placeholder</title>
+  <desc id="desc">A refined abstract portrait placeholder for an academic profile photo.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#1b2421"/>
+      <stop offset="0.55" stop-color="#43524a"/>
+      <stop offset="1" stop-color="#d6a24a"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="35%" r="48%">
+      <stop offset="0" stop-color="#f5efe2" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#f5efe2" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect x="42" y="42" width="716" height="916" rx="34" fill="#101410" opacity="0.42"/>
+  <circle cx="400" cy="330" r="210" fill="url(#halo)"/>
+  <circle cx="400" cy="336" r="138" fill="#ece7dc"/>
+  <path d="M175 842c30-190 152-296 225-296s195 106 225 296" fill="#ece7dc"/>
+  <path d="M155 858c40-154 142-244 245-244s205 90 245 244" fill="#151917" opacity="0.28"/>
+  <path d="M118 210c170-72 366-78 564-16" fill="none" stroke="#e1b35b" stroke-opacity="0.5" stroke-width="3"/>
+  <path d="M142 746c182 56 354 52 516-14" fill="none" stroke="#f5efe2" stroke-opacity="0.28" stroke-width="3"/>
+</svg>

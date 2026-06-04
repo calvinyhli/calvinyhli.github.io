@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" role="img" aria-labelledby="title desc">
+  <title id="title">FsrGAN paper schematic</title>
+  <desc id="desc">Article-specific schematic for satellite and radar fusion nowcasting.</desc>
+  <rect width="760" height="440" rx="28" fill="#f7fbf8"/>
+  <rect x="28" y="28" width="704" height="384" rx="24" fill="#ffffff" stroke="#cadfcf" stroke-width="3"/>
+  <text x="54" y="74" font-family="Arial, sans-serif" font-size="34" font-weight="800" fill="#166c52">FsrGAN</text>
+  <text x="54" y="106" font-family="Arial, sans-serif" font-size="18" fill="#557064">Satellite and radar fusion prediction network</text>
+  <g transform="translate(58 142)">
+    <rect width="138" height="116" rx="18" fill="#e5f2ff" stroke="#61a1d7" stroke-width="3"/>
+    <text x="69" y="39" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#286f9d">Satellite</text>
+    <path d="M32 73c30-34 52 32 88-5" fill="none" stroke="#2f8ed3" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="98" cy="72" r="14" fill="#f7d46a"/>
+  </g>
+  <g transform="translate(58 278)">
+    <rect width="138" height="84" rx="18" fill="#fff0e3" stroke="#dd9157" stroke-width="3"/>
+    <text x="69" y="36" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#9d4c22">Radar</text>
+    <path d="M34 58c24-24 46 18 70-8" fill="none" stroke="#d76f32" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <path d="M220 198h80" stroke="#166c52" stroke-width="8" stroke-linecap="round"/>
+  <path d="M220 320h80" stroke="#166c52" stroke-width="8" stroke-linecap="round"/>
+  <path d="m300 198-22-15v30z" fill="#166c52"/>
+  <path d="m300 320-22-15v30z" fill="#166c52"/>
+  <g transform="translate(324 136)">
+    <rect width="178" height="226" rx="22" fill="#eef8f2" stroke="#69b486" stroke-width="3"/>
+    <text x="89" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#1d6945">FusionGAN</text>
+    <rect x="34" y="72" width="110" height="30" rx="10" fill="#ffffff" stroke="#6bb482" stroke-width="3"/>
+    <rect x="34" y="118" width="110" height="30" rx="10" fill="#ffffff" stroke="#6bb482" stroke-width="3"/>
+    <rect x="34" y="164" width="110" height="30" rx="10" fill="#ffffff" stroke="#6bb482" stroke-width="3"/>
+    <path d="M154 86h38M154 132h38M154 178h38" stroke="#1d6945" stroke-width="5" stroke-linecap="round"/>
+    <text x="89" y="215" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#557064">attention fusion</text>
+  </g>
+  <path d="M526 248h84" stroke="#166c52" stroke-width="8" stroke-linecap="round"/>
+  <path d="m610 248-22-15v30z" fill="#166c52"/>
+  <g transform="translate(630 165)">
+    <rect width="72" height="166" rx="18" fill="#e9f3ff" stroke="#73a8d3" stroke-width="3"/>
+    <path d="M20 118h32M20 92h32M20 66h32" stroke="#2877aa" stroke-width="8" stroke-linecap="round"/>
+    <text x="36" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#2877aa">Rain</text>
+    <text x="36" y="147" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#2877aa">t+1...</text>
+  </g>
+</svg>

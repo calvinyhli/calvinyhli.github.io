@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Interface review teaser</title>
+  <desc id="desc">Abstract review interface panels with annotations and explanation paths.</desc>
+  <rect width="1200" height="900" fill="#f5f4ec"/>
+  <rect x="80" y="90" width="1040" height="720" rx="34" fill="#17211e"/>
+  <rect x="126" y="142" width="304" height="596" rx="18" fill="#f7f8f4"/>
+  <rect x="478" y="142" width="596" height="250" rx="18" fill="#f7f8f4"/>
+  <rect x="478" y="430" width="596" height="308" rx="18" fill="#f7f8f4"/>
+  <g fill="#b74b36">
+    <rect x="160" y="184" width="160" height="18" rx="9"/>
+    <rect x="518" y="184" width="230" height="18" rx="9"/>
+    <rect x="518" y="472" width="180" height="18" rx="9"/>
+  </g>
+  <g fill="#17211e" opacity="0.22">
+    <rect x="160" y="246" width="222" height="14" rx="7"/>
+    <rect x="160" y="290" width="178" height="14" rx="7"/>
+    <rect x="160" y="334" width="210" height="14" rx="7"/>
+    <rect x="518" y="246" width="460" height="14" rx="7"/>
+    <rect x="518" y="290" width="380" height="14" rx="7"/>
+    <rect x="518" y="532" width="440" height="14" rx="7"/>
+    <rect x="518" y="576" width="500" height="14" rx="7"/>
+    <rect x="518" y="620" width="320" height="14" rx="7"/>
+  </g>
+  <path d="M320 510c150-120 260-80 388-176 100-74 180-80 268-46" fill="none" stroke="#d9ad3a" stroke-width="8" stroke-linecap="round"/>
+  <g fill="#08766f">
+    <circle cx="320" cy="510" r="18"/>
+    <circle cx="548" cy="396" r="18"/>
+    <circle cx="708" cy="334" r="18"/>
+    <circle cx="976" cy="288" r="18"/>
+  </g>
+</svg>

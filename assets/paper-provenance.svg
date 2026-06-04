@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Dataset provenance teaser</title>
+  <desc id="desc">Connected provenance blocks showing dataset lineage and transformations.</desc>
+  <rect width="1200" height="900" fill="#edf3ef"/>
+  <g stroke="#25312c" stroke-opacity="0.24" stroke-width="5" fill="none">
+    <path d="M260 250h210l130 150h210l130 160"/>
+    <path d="M260 650h210l130-150h210"/>
+    <path d="M470 250v400"/>
+  </g>
+  <g>
+    <rect x="130" y="150" width="260" height="200" rx="28" fill="#08766f"/>
+    <rect x="340" y="550" width="260" height="200" rx="28" fill="#17211e"/>
+    <rect x="470" y="300" width="260" height="200" rx="28" fill="#b98920"/>
+    <rect x="810" y="460" width="260" height="200" rx="28" fill="#b74b36"/>
+  </g>
+  <g fill="#f7f8f4" opacity="0.82">
+    <rect x="176" y="204" width="150" height="16" rx="8"/>
+    <rect x="176" y="252" width="96" height="16" rx="8"/>
+    <rect x="386" y="604" width="150" height="16" rx="8"/>
+    <rect x="386" y="652" width="96" height="16" rx="8"/>
+    <rect x="516" y="354" width="150" height="16" rx="8"/>
+    <rect x="516" y="402" width="96" height="16" rx="8"/>
+    <rect x="856" y="514" width="150" height="16" rx="8"/>
+    <rect x="856" y="562" width="96" height="16" rx="8"/>
+  </g>
+  <g fill="#f7f8f4">
+    <circle cx="470" cy="250" r="18"/>
+    <circle cx="600" cy="400" r="18"/>
+    <circle cx="810" cy="500" r="18"/>
+  </g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" role="img" aria-labelledby="title desc">
+  <title id="title">Two-Stage UA-GAN paper schematic</title>
+  <desc id="desc">Article-specific schematic for two-stage UA-GAN precipitation nowcasting.</desc>
+  <rect width="760" height="440" rx="28" fill="#fffaf3"/>
+  <rect x="28" y="28" width="704" height="384" rx="24" fill="#ffffff" stroke="#ead2b8" stroke-width="3"/>
+  <text x="54" y="74" font-family="Arial, sans-serif" font-size="34" font-weight="800" fill="#a85b20">Two-Stage UA-GAN</text>
+  <text x="54" y="106" font-family="Arial, sans-serif" font-size="18" fill="#785f4b">Coarse prediction and adversarial refinement for precipitation nowcasting</text>
+  <g transform="translate(58 150)">
+    <rect width="132" height="136" rx="20" fill="#e9f4ff" stroke="#74a8d7" stroke-width="3"/>
+    <text x="66" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#2f6f9d">Radar</text>
+    <path d="M30 76c20-22 36 16 56-7s27 11 34 3" fill="none" stroke="#317fb9" stroke-width="7" stroke-linecap="round"/>
+    <path d="M31 105h68" stroke="#91c0e5" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <path d="M214 218h76" stroke="#a85b20" stroke-width="8" stroke-linecap="round"/>
+  <path d="m290 218-22-15v30z" fill="#a85b20"/>
+  <g transform="translate(314 132)">
+    <rect width="142" height="172" rx="22" fill="#fff2e7" stroke="#dc9458" stroke-width="3"/>
+    <text x="71" y="41" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#9b511c">Stage 1</text>
+    <text x="71" y="68" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#9b511c">coarse U-Net</text>
+    <rect x="30" y="96" width="82" height="20" rx="7" fill="#ffd8a8"/>
+    <rect x="43" y="126" width="56" height="20" rx="7" fill="#e9a365"/>
+  </g>
+  <path d="M480 218h76" stroke="#a85b20" stroke-width="8" stroke-linecap="round"/>
+  <path d="m556 218-22-15v30z" fill="#a85b20"/>
+  <g transform="translate(580 132)">
+    <rect width="126" height="172" rx="22" fill="#f3fbef" stroke="#77ad68" stroke-width="3"/>
+    <text x="63" y="41" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#437a35">Stage 2</text>
+    <text x="63" y="68" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#437a35">UA-GAN</text>
+    <path d="M29 116h68M29 145h68" stroke="#6cae5b" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="92" cy="100" r="15" fill="#f6c55d"/>
+  </g>
+  <path d="M370 340c64 38 152 35 210-4" fill="none" stroke="#5f9b53" stroke-width="6" stroke-linecap="round" stroke-dasharray="13 12"/>
+  <text x="478" y="384" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#5f9b53">uncertainty-aware refinement</text>
+</svg>

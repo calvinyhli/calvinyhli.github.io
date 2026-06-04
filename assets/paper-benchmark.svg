@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Benchmark drift teaser</title>
+  <desc id="desc">Evaluation curves separating over time across a structured chart.</desc>
+  <rect width="1200" height="900" fill="#111411"/>
+  <rect x="96" y="90" width="1008" height="720" rx="34" fill="#f3efe4"/>
+  <g stroke="#1b211d" stroke-opacity="0.14" stroke-width="2">
+    <path d="M180 690h840"/>
+    <path d="M180 570h840"/>
+    <path d="M180 450h840"/>
+    <path d="M180 330h840"/>
+    <path d="M180 210h840"/>
+    <path d="M300 160v560"/>
+    <path d="M480 160v560"/>
+    <path d="M660 160v560"/>
+    <path d="M840 160v560"/>
+  </g>
+  <path d="M180 646c110-60 180-70 292-124 130-62 226-194 352-248 80-34 134-42 196-60" fill="none" stroke="#08766f" stroke-width="12" stroke-linecap="round"/>
+  <path d="M180 560c118-18 226 26 330 54 158 44 294 52 510-18" fill="none" stroke="#b74b36" stroke-width="12" stroke-linecap="round"/>
+  <path d="M180 450c100 22 214 26 330-12 160-52 306-36 510 102" fill="none" stroke="#b98920" stroke-width="12" stroke-linecap="round"/>
+  <g fill="#111411">
+    <circle cx="472" cy="522" r="13"/>
+    <circle cx="824" cy="274" r="13"/>
+    <circle cx="510" cy="614" r="13"/>
+    <circle cx="910" cy="568" r="13"/>
+  </g>
+  <rect x="180" y="724" width="280" height="22" rx="11" fill="#111411" opacity="0.18"/>
+</svg>

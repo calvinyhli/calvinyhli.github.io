@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" role="img" aria-labelledby="title desc">
+  <title id="title">SCRD paper schematic</title>
+  <desc id="desc">Article-specific schematic for residual diffusion precipitation nowcasting.</desc>
+  <rect width="760" height="440" rx="28" fill="#fbf8ff"/>
+  <rect x="28" y="28" width="704" height="384" rx="24" fill="#ffffff" stroke="#dacbea" stroke-width="3"/>
+  <text x="54" y="74" font-family="Arial, sans-serif" font-size="34" font-weight="800" fill="#64439b">SCRD</text>
+  <text x="54" y="106" font-family="Arial, sans-serif" font-size="18" fill="#6e6379">Spatiotemporal cues-guided residual diffusion nowcasting</text>
+  <g transform="translate(58 152)" fill="none" stroke-linecap="round">
+    <rect width="136" height="152" rx="20" fill="#eef6ff" stroke="#82abd3" stroke-width="3"/>
+    <text x="68" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#386f9f">Radar Seq.</text>
+    <path d="M28 74c24-28 47 22 80-8" stroke="#3d86bd" stroke-width="7"/>
+    <path d="M28 104c24-28 47 22 80-8" stroke="#83bce3" stroke-width="7"/>
+  </g>
+  <path d="M218 230h86" stroke="#64439b" stroke-width="8" stroke-linecap="round"/>
+  <path d="m304 230-22-15v30z" fill="#64439b"/>
+  <g transform="translate(328 132)">
+    <rect width="168" height="196" rx="22" fill="#f6efff" stroke="#9c7bd2" stroke-width="3"/>
+    <text x="84" y="42" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#64439b">ST Cues</text>
+    <circle cx="55" cy="91" r="26" fill="#ffffff" stroke="#9c7bd2" stroke-width="5"/>
+    <circle cx="112" cy="91" r="26" fill="#ffffff" stroke="#9c7bd2" stroke-width="5"/>
+    <path d="M55 117v36M112 117v36M55 153h57" stroke="#64439b" stroke-width="7" stroke-linecap="round"/>
+    <rect x="39" y="158" width="90" height="24" rx="8" fill="#d7c8ed"/>
+  </g>
+  <path d="M520 230h84" stroke="#64439b" stroke-width="8" stroke-linecap="round"/>
+  <path d="m604 230-22-15v30z" fill="#64439b"/>
+  <g transform="translate(624 148)">
+    <rect width="82" height="164" rx="18" fill="#fff4e8" stroke="#d98a42" stroke-width="3"/>
+    <text x="41" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#a95519">Diffusion</text>
+    <path d="M22 77h38M22 103h38M22 129h38" stroke="#d9792b" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <path d="M460 352c-70 44-206 42-272-2" fill="none" stroke="#d9792b" stroke-width="6" stroke-linecap="round" stroke-dasharray="13 12"/>
+  <text x="326" y="390" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#d9792b">residual refinement</text>
+</svg>

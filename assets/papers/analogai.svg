@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" role="img" aria-labelledby="title desc">
+  <title id="title">AnalogAI paper schematic</title>
+  <desc id="desc">Article-specific schematic for AnalogAI accuracy recovery under analog computing.</desc>
+  <rect width="760" height="440" rx="28" fill="#f7fbff"/>
+  <rect x="28" y="28" width="704" height="384" rx="24" fill="#ffffff" stroke="#c7d8eb" stroke-width="3"/>
+  <text x="54" y="74" font-family="Arial, sans-serif" font-size="34" font-weight="800" fill="#195a8f">AnalogAI</text>
+  <text x="54" y="106" font-family="Arial, sans-serif" font-size="18" fill="#57738c">Accuracy recovery framework for DNNs under analog computing</text>
+  <g transform="translate(54 146)">
+    <rect width="174" height="138" rx="18" fill="#e7f0ff" stroke="#87aee0" stroke-width="3"/>
+    <text x="87" y="43" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#1d4f82">Pre-trained</text>
+    <text x="87" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#1d4f82">DNN</text>
+    <path d="M42 104h90" stroke="#1d4f82" stroke-width="8" stroke-linecap="round"/>
+    <path d="M55 119h64" stroke="#75a5de" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <path d="M252 214h84" stroke="#2f7bbd" stroke-width="8" stroke-linecap="round"/>
+  <path d="m336 214-22-15v30z" fill="#2f7bbd"/>
+  <g transform="translate(360 126)">
+    <rect width="142" height="176" rx="20" fill="#fff5e4" stroke="#e1a13d" stroke-width="3"/>
+    <text x="71" y="41" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#8c5411">Analog</text>
+    <text x="71" y="68" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#8c5411">Compute</text>
+    <g fill="#e1a13d">
+      <rect x="36" y="93" width="20" height="20" rx="4"/>
+      <rect x="62" y="93" width="20" height="20" rx="4"/>
+      <rect x="88" y="93" width="20" height="20" rx="4"/>
+      <rect x="36" y="119" width="20" height="20" rx="4"/>
+      <rect x="62" y="119" width="20" height="20" rx="4"/>
+      <rect x="88" y="119" width="20" height="20" rx="4"/>
+    </g>
+  </g>
+  <path d="M526 214h84" stroke="#2f7bbd" stroke-width="8" stroke-linecap="round"/>
+  <path d="m610 214-22-15v30z" fill="#2f7bbd"/>
+  <g transform="translate(628 146)">
+    <rect width="78" height="138" rx="18" fill="#eaf7ee" stroke="#6bb482" stroke-width="3"/>
+    <path d="M25 79 39 94 58 50" fill="none" stroke="#279654" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="39" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#227044">Recovered</text>
+  </g>
+  <path d="M431 328c-40 34-125 34-158 2" fill="none" stroke="#bc3140" stroke-width="6" stroke-linecap="round" stroke-dasharray="14 12"/>
+  <path d="m269 329 28-4-12 24z" fill="#bc3140"/>
+  <text x="356" y="376" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#bc3140">calibration and correction loop</text>
+</svg>

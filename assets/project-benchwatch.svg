@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 875" role="img" aria-labelledby="title desc">
+  <title id="title">BenchWatch preview</title>
+  <desc id="desc">A monitoring dashboard preview with benchmark health charts.</desc>
+  <rect width="1400" height="875" fill="#f5f4ec"/>
+  <rect x="76" y="78" width="1248" height="720" rx="36" fill="#111411"/>
+  <rect x="132" y="136" width="1136" height="130" rx="24" fill="#252b27"/>
+  <rect x="132" y="320" width="520" height="420" rx="24" fill="#f7f8f4"/>
+  <rect x="706" y="320" width="562" height="420" rx="24" fill="#f7f8f4"/>
+  <g fill="#d9ad3a">
+    <rect x="184" y="184" width="190" height="18" rx="9"/>
+    <rect x="760" y="372" width="190" height="18" rx="9"/>
+  </g>
+  <g stroke="#111411" stroke-opacity="0.15" stroke-width="2">
+    <path d="M190 660h400"/>
+    <path d="M190 560h400"/>
+    <path d="M190 460h400"/>
+    <path d="M782 660h400"/>
+    <path d="M782 560h400"/>
+    <path d="M782 460h400"/>
+  </g>
+  <path d="M194 632c90-64 172-82 254-38 58 30 96 20 142-56" fill="none" stroke="#b98920" stroke-width="10" stroke-linecap="round"/>
+  <path d="M786 610c70-128 172-164 254-114 58 36 96 28 142-58" fill="none" stroke="#08766f" stroke-width="10" stroke-linecap="round"/>
+  <g fill="#b74b36">
+    <circle cx="448" cy="594" r="14"/>
+    <circle cx="1040" cy="496" r="14"/>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 875" role="img" aria-labelledby="title desc">
+  <title id="title">AtlasLab dashboard preview</title>
+  <desc id="desc">A polished dashboard preview for an AI evaluation workspace.</desc>
+  <rect width="1400" height="875" fill="#f6f7f0"/>
+  <rect x="70" y="70" width="1260" height="735" rx="36" fill="#141917"/>
+  <rect x="110" y="122" width="220" height="632" rx="24" fill="#202a26"/>
+  <rect x="370" y="122" width="410" height="260" rx="24" fill="#f7f8f4"/>
+  <rect x="820" y="122" width="400" height="260" rx="24" fill="#eef4ef"/>
+  <rect x="370" y="420" width="850" height="334" rx="24" fill="#f7f8f4"/>
+  <g fill="#4fc5b7">
+    <rect x="148" y="174" width="116" height="14" rx="7"/>
+    <rect x="420" y="174" width="180" height="16" rx="8"/>
+    <rect x="870" y="174" width="160" height="16" rx="8"/>
+  </g>
+  <g fill="#141917" opacity="0.22">
+    <rect x="420" y="232" width="280" height="16" rx="8"/>
+    <rect x="420" y="284" width="220" height="16" rx="8"/>
+    <rect x="870" y="232" width="260" height="16" rx="8"/>
+    <rect x="870" y="284" width="210" height="16" rx="8"/>
+  </g>
+  <path d="M430 690c100-130 210-34 324-156 104-110 210-84 370-150" fill="none" stroke="#08766f" stroke-width="12" stroke-linecap="round"/>
+  <g fill="#d9ad3a">
+    <circle cx="430" cy="690" r="16"/>
+    <circle cx="754" cy="534" r="16"/>
+    <circle cx="1124" cy="384" r="16"/>
+  </g>
+</svg>
