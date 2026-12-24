@@ -1,0 +1,15 @@
+<svg id="nav" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>YH</title>
+  <style>
+    .ink { fill: #153a59 }
+    .wine { fill: #943e49 }
+    @media (prefers-color-scheme: dark) {
+      :root:not(:target) .ink { fill: #a2d1fb }
+      :root:not(:target) .wine { fill: #ffabb0 }
+    }
+  </style>
+  <path class="ink" d="M2 6h21l-.4 2C18 8.2 17 9.2 18 13l5 15L35 12c2-3 1-3.8-3.5-4L32 6h16l-.5 2Q42 8 38 13L25 31l-3.4 15C19.4 56 14 61 7.7 61 1 61 .2 53.3 5 52.3c5-1 4.5 5.8 6 4.2 1.6-1.7 2.4-5.5 3.5-10.6L18 31 10 12Q8.5 8 2 8Z"/>
+  <path class="wine" d="M33 20h12l-.5 2C41 22 40 23 39.3 26L33 54q-.6 3 4.5 3l-.5 2H19l.5-2q5 0 6-4l6-27q.8-3-1.8-3.4Z
+  M47 20h17l-.5 2q-4.5 0-5.5 4l-6 27q-.9 4 4.5 4l-.5 2H38.5l.5-2q4.5 0 5.4-4l6-27q.9-4-4-4Z"/>
+  <path class="wine" d="M8 46Q17 34 35 37T61 31Q56 43 34 41T8 46Z"/>
+</svg>
