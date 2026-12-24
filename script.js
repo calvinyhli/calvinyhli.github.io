@@ -317,3 +317,14 @@ for (const paper of [...publications].sort((a, b) => b.year - a.year)) {
   };
   publicationList.append(article);
 }
+
+if ("IntersectionObserver" in window && matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+  const reveal = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      reveal.unobserve(entry.target);
+      entry.target.classList.add("enter");
+    }
+  });
+  for (const article of publicationList.children) reveal.observe(article);
+}

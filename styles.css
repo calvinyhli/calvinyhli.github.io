@@ -1,5 +1,5 @@
 * { box-sizing: border-box }
-:root { --ink: #272422; --rule: #deddda; --blue: #165c97; --wine: #773738 }
+:root { --ink: #272422; --rule: #deddda; --blue: #165c97; --wine: #882b35 }
 body { margin: 0; color: #403e3b; background: white; font: 18px/1.48 Palatino, "Palatino Linotype", "Book Antiqua", Georgia, serif }
 .wrap { width: min(1000px, 92%); margin: auto }
 a, summary, button { color: var(--blue); cursor: pointer; text-decoration: none; text-underline-offset: 3px }
@@ -11,10 +11,10 @@ nav div, .heading, .links, .resources, footer { display: flex; align-items: base
 nav div { min-height: 60px; align-items: center; font-size: 16px }
 .brand { display: flex; align-items: center; gap: 10px; margin-right: auto; font-size: 19px; font-weight: bold }
 .brand img { width: 38px; height: 38px }
-header { display:grid; grid-template-columns: 1fr 164px; gap: 9px 44px; padding: 31px 0 8px }
+header { display:grid; grid-template-columns: minmax(0,1fr) 174px; gap: 13px 44px; padding: 31px 0 8px }
 h1 { font-size: 51px; line-height: 1.18; letter-spacing: -1.4px }
-h1 span { font: 25px "Kaiti SC", KaiTi, serif; margin-left: 10px; letter-spacing: 1px; color: #56504b; white-space: nowrap }
-figure { grid-area: 1 / 2 / 3; align-self: center }
+h1 span { display: inline-block; font: 26px/1.4 "STFangsong", "FangSong", "Songti SC", serif; margin-left: 12px; letter-spacing: 0; color: #69645e; white-space: nowrap }
+figure { grid-area: 1 / 2 / 4; align-self: center; overflow: hidden; border-radius: 10px; box-shadow: 0 8px 24px #27242214 }
 img { display: block; width: 100%; height: auto }
 small { font-size: 14px; color: #605e5a }
 header p + p { margin-top: 10px }
@@ -22,7 +22,9 @@ header p + p { margin-top: 10px }
 .accent { font-style: italic; color: var(--wine) }
 a:hover, summary:hover, button:hover { color: var(--wine) }
 .previous { font-size: 16px }
-.links { margin-top: 18px; font-size: 16px }
+.links { font-size: 16px }
+.links a, footer a[href^="mailto:"], .resources a[href*="github.io"], .resources a[href*="github.com"] { color: var(--wine) }
+h3 a { color: #254e6b }
 footer a:last-child { margin-left: auto }
 .heading { justify-content: space-between; padding: 32px 0 0 }
 h2 { font-weight: normal; font-size: 30px; line-height: 1.3 }
@@ -50,26 +52,59 @@ button { background: none; border: none; padding: 0; font: inherit }
 footer { padding: 30px 0 50px; font-size: 16px }
 @media (max-width: 760px) {
   body { font-size: 17px }
-  header { grid-template-columns: 1fr 104px; gap: 12px 16px; padding: 24px 0 }
-  figure { grid-area: 1 / 2 / 2 }
-  header > div { grid-column: 1 / -1 }
-  h1 { font-size: 38px }
-  h1 span { display: block; font-size: 23px; margin: 5px 0 0 }
+  .wrap { width: 89% }
+  nav div { min-height: 55px; gap: 16px; font-size: 15px }
+  .brand span { display: none }
+  .brand img { width: 32px; height: 32px }
+  header { grid-template-columns: clamp(86px, 25vw, 116px) minmax(0, 1fr); gap: 0 clamp(16px, 5vw, 32px); padding: 28px 0 0 }
+  figure { grid-area: 1 / 1 / 3 }
+  h1 { grid-area: 1 / 2; align-self: end; font-size: clamp(29px, 8.7vw, 40px); letter-spacing: -.8px }
+  h1 span { display: block; font-size: 23px; margin: 4px 0 0 }
+  .links { grid-area: 2 / 2; align-self: start; margin-top: 9px; gap: 4px 14px; font-size: 16px }
+  .bio { grid-area: 3 / 1 / 4 / -1; margin-top: 22px; line-height: 1.56 }
+  .previous { font-size: inherit }
   h2 { font-size: 26px }
   h3 { font-size: 20px }
   article { grid-template-columns: 31% minmax(0,1fr); gap: 16px }
 }
 @media (max-width: 560px) {
-  nav div { gap: 4px 12px; font-size: 15px; min-height: 52px }
-  .brand { font-size: 16px }
-  .brand img { width: 32px; height: 32px }
-  header { grid-template-columns: 1fr 24% }
   .heading,footer { gap: 6px 12px }
   article { display: block }
   article.featured::before { left: -9px }
   .figure { display: block; margin: 0 auto 16px; max-width: 320px }
   footer h2 { width: 100% }
 }
-@media (max-width: 380px) {
-  .brand span { display: none }
+@media (max-width: 360px) {
+  nav div { gap: 12px }
+  .links { gap: 10px; font-size: 15px }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth }
+  a, summary, button { transition: color .22s ease }
+  h1, .bio, .links, .heading, .enter {
+    animation: rise .68s cubic-bezier(.22,1,.36,1) backwards;
+  }
+  .bio { animation-delay: .09s }
+  .links { animation-delay: .14s }
+  .heading { animation-delay: .18s }
+  figure { animation: portrait .92s cubic-bezier(.22,1,.36,1) backwards }
+  figure img { animation: settle 1.3s cubic-bezier(.22,1,.36,1) }
+  figure, .figure img, .brand img { transition: transform .65s cubic-bezier(.22,1,.36,1), box-shadow .65s ease }
+  @media (hover: hover) and (pointer: fine) {
+    figure:hover { transform: translateY(-4px); box-shadow: 0 16px 32px #27242226 }
+    figure img { transition: transform 1s cubic-bezier(.22,1,.36,1) }
+    figure:hover img { transform: scale(1.055) }
+    .figure:hover img { transform: scale(1.035) }
+    .brand:hover img { transform: rotate(-6deg) }
+  }
+}
+@keyframes rise {
+  from { opacity: 0; transform: translateY(12px) }
+}
+@keyframes portrait {
+  from { opacity: 0; clip-path: inset(0 0 22% round 10px) }
+  to { opacity: 1; clip-path: inset(0 round 10px) }
+}
+@keyframes settle {
+  from { transform: scale(1.09) }
 }
