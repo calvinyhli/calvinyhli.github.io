@@ -1,3 +1,9 @@
+@font-face {
+  font-family: "YH Name";
+  src: url("assets/yh-name.woff2") format("woff2");
+  font-display: swap;
+  unicode-range: U+674E, U+82F1, U+8C6A;
+}
 * { box-sizing: border-box }
 :root { --ink: #272422; --rule: #deddda; --blue: #165c97; --wine: #882b35 }
 body { margin: 0; color: #403e3b; background: white; font: 18px/1.48 Palatino, "Palatino Linotype", "Book Antiqua", Georgia, serif }
@@ -13,7 +19,7 @@ nav div { min-height: 60px; align-items: center; font-size: 16px }
 .brand img { width: 38px; height: 38px }
 header { display:grid; grid-template-columns: minmax(0,1fr) 174px; gap: 13px 44px; padding: 31px 0 8px }
 h1 { font-size: 51px; line-height: 1.18; letter-spacing: -1.4px }
-h1 span { display: inline-block; font: 26px/1.4 "STFangsong", "FangSong", "Songti SC", serif; margin-left: 12px; letter-spacing: 0; color: #69645e; white-space: nowrap }
+h1 span { display: inline-block; font: 26px/1.4 "YH Name", "STFangsong", "FangSong", "Songti SC", serif; margin-left: 12px; letter-spacing: 0; color: #69645e; white-space: nowrap }
 figure { grid-area: 1 / 2 / 4; align-self: center; overflow: hidden; border-radius: 10px; box-shadow: 0 8px 24px #27242214 }
 img { display: block; width: 100%; height: auto }
 small { font-size: 14px; color: #605e5a }
@@ -51,16 +57,17 @@ pre { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0 0 10px; font-siz
 button { background: none; border: none; padding: 0; font: inherit }
 footer { padding: 30px 0 50px; font-size: 16px }
 @media (max-width: 760px) {
-  body { font-size: 17px }
+  body { font-size: 17px; overflow-wrap: anywhere }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100% }
   .wrap { width: 89% }
   nav div { min-height: 55px; gap: 16px; font-size: 15px }
   .brand span { display: none }
   .brand img { width: 32px; height: 32px }
-  header { grid-template-columns: clamp(86px, 25vw, 116px) minmax(0, 1fr); gap: 0 clamp(16px, 5vw, 32px); padding: 28px 0 0 }
-  figure { grid-area: 1 / 1 / 3 }
-  h1 { grid-area: 1 / 2; align-self: end; font-size: clamp(29px, 8.7vw, 40px); letter-spacing: -.8px }
+  header { grid-template-columns: minmax(0, 1fr) clamp(86px, 25vw, 116px); gap: 0 clamp(16px, 5vw, 32px); padding: 28px 0 0 }
+  figure { grid-area: 1 / 2 / 3 }
+  h1 { grid-area: 1 / 1; align-self: end; font-size: clamp(29px, 8.7vw, 40px); letter-spacing: -.8px }
   h1 span { display: block; font-size: 23px; margin: 4px 0 0 }
-  .links { grid-area: 2 / 2; align-self: start; margin-top: 9px; gap: 4px 14px; font-size: 16px }
+  .links { grid-area: 2 / 1; align-self: start; margin-top: 9px; gap: 4px 14px; font-size: 16px }
   .bio { grid-area: 3 / 1 / 4 / -1; margin-top: 22px; line-height: 1.56 }
   .previous { font-size: inherit }
   h2 { font-size: 26px }
